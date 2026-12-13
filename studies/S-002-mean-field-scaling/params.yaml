@@ -1,1 +1,7 @@
 seed: 0
+L: [8, 12, 16, 24, 32]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7]
+n_therm: 500
+n_meas: 2000
+n_boot: 2000
+bootstrap_seed: 0
