@@ -8,3 +8,10 @@ One entry per incident. Kind is one of: blocked-wrongly, let-through-wrongly, to
 - Should have: let the user pass the identity (for example `demon init --git-user-email ...` or honouring `GIT_AUTHOR_EMAIL`), or warn that the first commit used the global identity before a public push.
 - Kind: let-through-wrongly
 - Status: open
+
+## F-02 lock accepts a preregistration with no number
+- Doing: testing the gate on S-001: every `prereg.md` section filled with the single word `tbd`, then `demon lock S-001`.
+- Tool did: printed `0 errors, 0 warnings`, then `locked S-001: 31db918...` and exited 0 (commit `31db918 lock: preregister S-001`). No section had a number, a tolerance or a criterion that could fail.
+- Should have: refuse to lock when the Predictions section has no number, or the Falsification criterion names no threshold (even a crude check: at least one digit in each of those two sections).
+- Kind: let-through-wrongly
+- Status: open
