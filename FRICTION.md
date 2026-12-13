@@ -36,3 +36,10 @@ One entry per incident. Kind is one of: blocked-wrongly, let-through-wrongly, to
 - Should have: role text matching the code.
 - Kind: blocked-wrongly
 - Status: fixed in 0c1f72c
+
+## F-06 a number spelled in words passes the untagged-number check
+- Doing: adding a methodological note to the manuscript.
+- Tool did: a decimal gave an untagged-number warning; the same value written in words passed with no warning.
+- Should have: nothing obvious at a reasonable cost (a regex cannot read spelled numbers); the reviewer's L2 pass is the backstop.
+- Kind: let-through-wrongly
+- Status: open
