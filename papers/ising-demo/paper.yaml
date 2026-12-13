@@ -1,0 +1,15 @@
+slug: ising-demo
+title: ''
+venue:
+status: draft
+studies:
+- S-001
+- S-002
+claims: []
+figures: {}
+untagged_ok: []
+figure_command:
+- uv
+- run
+- python
+figure_timeout: 600
