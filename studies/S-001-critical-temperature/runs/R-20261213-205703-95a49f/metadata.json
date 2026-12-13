@@ -1,0 +1,52 @@
+{
+  "run_id": "R-20261213-205703-95a49f",
+  "study": "S-001",
+  "mode": "confirmatory",
+  "command": [
+    "uv",
+    "run",
+    "python",
+    "studies/S-001-critical-temperature/run.py"
+  ],
+  "params": {
+    "seed": 0,
+    "L": [
+      8,
+      16,
+      32
+    ],
+    "T_start": 2.2,
+    "T_step": 0.01,
+    "n_T": 15,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "n_therm": 500,
+    "n_meas": 8000,
+    "n_boot": 2000,
+    "bootstrap_seed": 0
+  },
+  "seed": 0,
+  "commit": "c0a5b9c637454f59ded3efc2b8b95d2482538981",
+  "dirty": false,
+  "env_hash": "629dbb0fae5f203675c2f2884ad153463c2f5f0644b83394ec13c4a5aa06c5b9",
+  "lock_hash": "ec466c88c9bfd207078d75211a22dc32289d913b3e8ded858c4ad69349a962f9",
+  "amendments": [],
+  "cache_key": "95a49f69970b9b7699b25f357d673f2557a0a24b885b6ebc54f0724bdb9f8466",
+  "cache_hit_of": null,
+  "started": "2026-12-13T20:53:31+00:00",
+  "finished": "2026-12-13T20:57:03+00:00",
+  "exit_code": 0,
+  "outputs": {
+    "binder.csv": "2752559eac0d88bb7e11e0adf2687b1fff62d559cdc2e6170bc7520e74400465",
+    "result.json": "9ade600074fcd031117d3d8370e4b084f5c58fa2f4bbb7dc60d96d647a5f177d"
+  },
+  "stored_only": []
+}
