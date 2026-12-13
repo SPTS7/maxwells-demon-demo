@@ -1,5 +1,5 @@
 toolkit_version: 0.2.0
-setup: pending
+setup: done
 layout: 1
 budgets:
   agents_md_tokens: 2500
