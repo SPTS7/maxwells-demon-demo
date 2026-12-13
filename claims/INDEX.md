@@ -2,3 +2,5 @@
 
 | ID | status | statement |
 |----|--------|-----------|
+| C-0001 | measured | The Binder-cumulant crossing of the 2D Ising model gives T_c = 2.2675 within 0.010 of the exact 2.2692, for lattice sizes L <= 32 |
+| C-0002 | refuted | The finite-size slope of <\|m\|> at T_c is -0.1238 (95% interval -0.1294 to -0.1199), which excludes the mean-field value -1 |
