@@ -1,13 +1,43 @@
 slug: ising-demo
-title: ''
+title: Two preregistered Monte Carlo tests on the 2D Ising model
 venue:
 status: draft
 studies:
 - S-001
 - S-002
-claims: []
-figures: {}
-untagged_ok: []
+claims:
+- C-0001
+- C-0002
+figures:
+  binder:
+    output: figures/binder.pdf
+    script: figures/binder.py
+    runs:
+    - S-001/R-20261213-205703-95a49f
+  scaling:
+    output: figures/scaling.pdf
+    script: figures/scaling.py
+    runs:
+    - S-002/R-20261213-210247-5cc2fe
+untagged_ok:
+- 2.2692
+- 2.20
+- 2.34
+- 0.01
+- 8
+- 12
+- 16
+- 24
+- 32
+- 500
+- 2000
+- 8000
+- 95
+- 1
+- 3
+- 4
+- 2
+- 0.125
 figure_command:
 - uv
 - run

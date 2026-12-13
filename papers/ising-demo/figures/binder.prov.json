@@ -1,0 +1,21 @@
+{
+  "command": [
+    "uv",
+    "run",
+    "python"
+  ],
+  "figure": "binder",
+  "output": "figures/binder.pdf",
+  "output_sha256": "b9bd71f453671b5cc60292a704f875afc81a41e9978c48ccacd8070e7a2c13b0",
+  "runs": {
+    "S-001/R-20261213-205703-95a49f": {
+      "commit": "c0a5b9c637454f59ded3efc2b8b95d2482538981",
+      "outputs": {
+        "binder.csv": "2752559eac0d88bb7e11e0adf2687b1fff62d559cdc2e6170bc7520e74400465",
+        "result.json": "9ade600074fcd031117d3d8370e4b084f5c58fa2f4bbb7dc60d96d647a5f177d"
+      }
+    }
+  },
+  "script": "figures/binder.py",
+  "script_sha256": "9656d11b04f98d6f91110d5146677ca6892c8175736ba98c0c9a6aa62be3dd89"
+}

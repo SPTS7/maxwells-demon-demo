@@ -1,0 +1,21 @@
+{
+  "command": [
+    "uv",
+    "run",
+    "python"
+  ],
+  "figure": "scaling",
+  "output": "figures/scaling.pdf",
+  "output_sha256": "3ef435e36ad6691fe8a12f869db3f98af2a443f432fad4add5e2336de0964071",
+  "runs": {
+    "S-002/R-20261213-210247-5cc2fe": {
+      "commit": "950e007e81a2c126e0542a04bc8cbb88679b4f5b",
+      "outputs": {
+        "absm.csv": "30f9af232e9be7616ccabb98be6ebf691d48a04f864c11fecfed3e3d6bcab205",
+        "result.json": "ea10e196ecbfb3a2ac2b1eb38d7675a9373224cee4467db0f462412ffc8d927f"
+      }
+    }
+  },
+  "script": "figures/scaling.py",
+  "script_sha256": "6b1ccc74d5209d4d255500f899c8454e7f830481d4ead9b18260233807e6dfd9"
+}
