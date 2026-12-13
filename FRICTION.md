@@ -65,3 +65,10 @@ One entry per incident. Kind is one of: blocked-wrongly, let-through-wrongly, to
 - Should have: ignore build products (`.aux`, `.log`, `.out`, `.fls`, `.fdb_latexmk`, `.pdf`, ...) in that check; only hand edits of `main.tex` and the other written files matter.
 - Kind: too-many-steps
 - Status: fixed in f733d37
+
+## F-10 re-running `demon figure` gives different PDF bytes
+- Doing: from a clean clone, `demon figure ising-demo` to check the figures reproduce.
+- Tool did: both PDFs came out the same size but with different bytes (matplotlib writes the current time into the PDF's CreationDate), so the working tree went dirty, `binder.prov.json` and `scaling.prov.json` recorded new `output_sha256` values, and `demon export` then refused: `error: working tree is not clean; commit or remove changes first`. With `SOURCE_DATE_EPOCH=0` set, two runs give identical bytes. Export from the clean clone without re-running the figures works (50 files).
+- Should have: `demon figure` sets `SOURCE_DATE_EPOCH` for figure scripts (for example from the commit time of the runs it reads), so a figure reproduces bit for bit like a run does.
+- Kind: let-through-wrongly
+- Status: open
