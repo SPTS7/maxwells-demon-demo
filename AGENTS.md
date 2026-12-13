@@ -28,4 +28,14 @@ Strategy:
 
 ## This project
 
-Not set up yet — run the setup-project skill.
+- Field: statistical physics.
+- Purpose: public demonstration of maxwells-demon on known results; the physics is not new, the method discipline is the point.
+- System: 2D Ising model, square lattice, periodic boundaries, J = k_B = 1, zero field unless stated.
+- Questions: Q-01 critical temperature, Q-02 magnetisation scaling at T_c, Q-03 susceptibility peak.
+- Methods: Monte Carlo simulation (Metropolis and Wolff cluster updates), Python with numpy, scipy and matplotlib; uv manages the environment. Randomness only through `numpy.random.default_rng(seed)`; same seeds must give bit-identical results.
+- Data sources: none external; all data is simulated. Runs stay small: all confirmatory runs together under 15 minutes on a laptop.
+- Conventions: energy per spin, magnetisation per spin (absolute value), temperature in units of J/k_B, lattice sizes L = 8..64, uncertainties from binning or jackknife with autocorrelation accounted for.
+- Known results the methods must reproduce: Onsager T_c = 2/ln(1 + sqrt 2) = 2.26919; exact spontaneous magnetisation M = (1 - sinh(2/T)^-4)^(1/8); critical exponents beta = 1/8, gamma = 7/4, nu = 1.
+- What settles a question: agreement with the exact value within combined uncertainty, with finite-size scaling across several L. A disagreement is a refutation and is reported like any other result.
+- Collaborators and harnesses: single author; claude-code, gemini-cli and antigravity.
+- MCP servers: none needed (no literature search presets accepted).
