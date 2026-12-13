@@ -1,9 +1,9 @@
 id: S-002
 slug: mean-field-scaling
 question: Q-02
-status: running
+status: analysed
 mode: confirmatory
 lock_hash: 9956624a013736bfa1cf183bf5b53614960a8c09df04accde16cfb47cf3dc403
 amendments: []
-verdict:
+verdict: refuted
 imported:
