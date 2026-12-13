@@ -29,3 +29,10 @@ One entry per incident. Kind is one of: blocked-wrongly, let-through-wrongly, to
 - Should have: the `claim` skill and the `demon new claim` help say so (a refuted hypothesis is recorded as a `measured` claim of what was observed), and `demon check` could warn when a claim marked `refuted` is the evidence of a closed study.
 - Kind: too-many-steps
 - Status: open
+
+## F-05 the reviewer role asks for a verified citation on every cited claim
+- Doing: L2 review of the paper.
+- Tool did: the reviewer role's "`checks.citation` is `verified` for every cited claim" led RV-010 to block the paper because two measured claims had empty `checks`, though the code requires verified citations only for literature claims.
+- Should have: role text matching the code.
+- Kind: blocked-wrongly
+- Status: fixed in 0c1f72c
