@@ -79,6 +79,7 @@ def analyse(rows, params: dict) -> dict:
         "slope": fit(a, sizes),
         "slope_ci_low": lo,
         "slope_ci_high": hi,
+        "slope_halfwidth": (hi - lo) / 2,
         "points": [{"L": L, "abs_m": float(x), "stderr": float(e)} for L, x, e in zip(sizes, m, se)],
         "n_seeds": len(seeds),
         "sensitivity_without_smallest_L": {

@@ -12,7 +12,7 @@ The 2D Ising model follows mean-field scaling at criticality: at T = T_c the mag
 
 ## Falsification criterion
 
-Refuted if the 95 % interval [`slope_ci_low`, `slope_ci_high`] of the fitted slope of log<|m|> against log L excludes -1.0. Supported if the interval contains -1.0 (a statistical statement: the data do not exclude mean-field scaling at this precision). There is no third outcome: the interval either contains -1.0 or it does not.
+Let h = (`slope_ci_high` - `slope_ci_low`) / 2 be the 95 % half-width of the slope interval (reported in `result.json` as `slope_halfwidth`). Refuted if the 95 % interval [`slope_ci_low`, `slope_ci_high`] of the fitted slope of log<|m|> against log L excludes -1.0 and h <= 0.1. Supported if the interval contains -1.0 and h <= 0.1 (a statistical statement: the data do not exclude mean-field scaling at this precision). Inconclusive if h > 0.1, whatever the interval contains: such an interval is too wide to count for or against the hypothesis.
 
 ## Analysis plan
 
