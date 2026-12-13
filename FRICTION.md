@@ -15,3 +15,10 @@ One entry per incident. Kind is one of: blocked-wrongly, let-through-wrongly, to
 - Should have: refuse to lock when the Predictions section has no number, or the Falsification criterion names no threshold (even a crude check: at least one digit in each of those two sections).
 - Kind: let-through-wrongly
 - Status: open
+
+## F-03 a missing role trailer is a warning that only a history rewrite clears
+- Doing: committing the Ising library and the S-001 prereg with a blank line between `Demon-Role:` and `Co-Authored-By:` (or without `Demon-Role:`).
+- Tool did: `demon check` warned `role-trailer : 3 commits change the record without a Demon-Role trailer`. Git reads only the last paragraph as trailers, so `Demon-Role:` above a blank line is not seen. The warning names past commits; the only way to clear it was to rewrite those (unpushed) commits' messages.
+- Should have: say in the commit guidance (AGENTS.md, `using-demon`) that all trailers go in one block at the end; and let a later commit acknowledge a past one (or warn once per commit range), so a pushed slip is not a warning forever.
+- Kind: too-many-steps
+- Status: open
