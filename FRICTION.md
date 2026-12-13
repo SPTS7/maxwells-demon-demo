@@ -43,3 +43,10 @@ One entry per incident. Kind is one of: blocked-wrongly, let-through-wrongly, to
 - Should have: nothing obvious at a reasonable cost (a regex cannot read spelled numbers); the reviewer's L2 pass is the backstop.
 - Kind: let-through-wrongly
 - Status: open
+
+## F-07 reproducing a run is a manual procedure
+- Doing: checking that a clean clone reproduces S-001 and S-002 from their seeds.
+- Tool did: no command for it. It took about six steps: clone, `uv sync`, set a git identity, `demon run <study> --no-cache -- <cmd>` per study (which records and commits a new confirmatory run in the clone), then compare the `outputs` hashes in two `metadata.json` files by hand. Both studies reproduced bit for bit.
+- Should have: `demon run --verify <run_id>`: rerun the recorded command at the recorded commit without recording anything, and report per output file whether the hash matches.
+- Kind: too-many-steps
+- Status: open
