@@ -22,8 +22,8 @@ The uncertainties are statistical only. The finite-size error of S-001 is not es
 - `claims/INDEX.md`: the approved claims.
 - `papers/ising-demo/`: manuscript, figure scripts, figures with provenance files, paper review.
 - [`TAMPER.md`](TAMPER.md): deliberate attempts to cheat the rules and what `demon` said.
-- [`FRICTION.md`](FRICTION.md): what this demo found wrong with the tool (refusals that were unreasonable, mistakes it let through, steps that took too many commands), with the status of each entry (open or fixed).
-- A built PDF of the paper is not committed yet: the exported LaTeX draft did not build cleanly (see F-08 in `FRICTION.md`).
+- [`FRICTION.md`](FRICTION.md): what this demo found wrong with the tool (refusals that were unreasonable, mistakes it let through, steps that took too many commands), with the status of each entry (open or fixed). It lists 9 entries: 3 are fixed in the tool, 6 are open.
+- [`paper/ising-demo.pdf`](paper/ising-demo.pdf): the paper, built from the LaTeX draft of `demon export` (4 pages), so it can be read without LaTeX.
 
 ## Reproduce
 
