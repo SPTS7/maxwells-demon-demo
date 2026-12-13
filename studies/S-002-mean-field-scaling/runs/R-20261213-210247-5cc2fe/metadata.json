@@ -1,0 +1,51 @@
+{
+  "run_id": "R-20261213-210247-5cc2fe",
+  "study": "S-002",
+  "mode": "confirmatory",
+  "command": [
+    "uv",
+    "run",
+    "python",
+    "studies/S-002-mean-field-scaling/run.py"
+  ],
+  "params": {
+    "seed": 0,
+    "L": [
+      8,
+      12,
+      16,
+      24,
+      32
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "n_therm": 500,
+    "n_meas": 2000,
+    "n_boot": 2000,
+    "bootstrap_seed": 0
+  },
+  "seed": 0,
+  "commit": "950e007e81a2c126e0542a04bc8cbb88679b4f5b",
+  "dirty": false,
+  "env_hash": "629dbb0fae5f203675c2f2884ad153463c2f5f0644b83394ec13c4a5aa06c5b9",
+  "lock_hash": "9956624a013736bfa1cf183bf5b53614960a8c09df04accde16cfb47cf3dc403",
+  "amendments": [],
+  "cache_key": "5cc2fe9b86387c4b8ffb14a57ed921c72e822127d6a9a5269c13ad9638ceacfd",
+  "cache_hit_of": null,
+  "started": "2026-12-13T21:02:42+00:00",
+  "finished": "2026-12-13T21:02:47+00:00",
+  "exit_code": 0,
+  "outputs": {
+    "absm.csv": "30f9af232e9be7616ccabb98be6ebf691d48a04f864c11fecfed3e3d6bcab205",
+    "result.json": "ea10e196ecbfb3a2ac2b1eb38d7675a9373224cee4467db0f462412ffc8d927f"
+  },
+  "stored_only": []
+}
