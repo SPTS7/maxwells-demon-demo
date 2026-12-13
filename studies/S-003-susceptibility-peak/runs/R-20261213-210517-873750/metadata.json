@@ -1,0 +1,40 @@
+{
+  "run_id": "R-20261213-210517-873750",
+  "study": "S-003",
+  "mode": "exploratory",
+  "command": [
+    "uv",
+    "run",
+    "python",
+    "studies/S-003-susceptibility-peak/run.py"
+  ],
+  "params": {
+    "seed": 200,
+    "L": [
+      8,
+      16,
+      32
+    ],
+    "T_min": 2.0,
+    "T_max": 3.0,
+    "n_T": 41,
+    "n_therm": 500,
+    "n_meas": 2000
+  },
+  "seed": 200,
+  "commit": "a5304efc9c1f3588312ac068b5b11beb0c3b1b5e",
+  "dirty": false,
+  "env_hash": "629dbb0fae5f203675c2f2884ad153463c2f5f0644b83394ec13c4a5aa06c5b9",
+  "lock_hash": null,
+  "amendments": [],
+  "cache_key": "873750045afece155e8e1b3d3b0b2cfec28640b16458e839eafc7028b94f346c",
+  "cache_hit_of": null,
+  "started": "2026-12-13T21:04:46+00:00",
+  "finished": "2026-12-13T21:05:17+00:00",
+  "exit_code": 0,
+  "outputs": {
+    "chi.csv": "3e780a82efb1d7b3de448517a7a35bccb6f95f97a198832575a6bdcd8a3128e9",
+    "result.json": "3b6a0187ab99f0a36a9c47dc95a4fb8bc286feec6df5cd7f8165d6f6ae266a00"
+  },
+  "stored_only": []
+}
