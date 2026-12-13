@@ -1,1 +1,7 @@
-seed: 0
+seed: 200
+L: [8, 16, 32]
+T_min: 2.0
+T_max: 3.0
+n_T: 41
+n_therm: 500
+n_meas: 2000

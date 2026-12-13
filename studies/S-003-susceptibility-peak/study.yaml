@@ -2,7 +2,7 @@ id: S-003
 slug: susceptibility-peak
 question: Q-03
 status: draft
-mode: confirmatory
+mode: exploratory
 lock_hash:
 amendments: []
 verdict:
