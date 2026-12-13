@@ -1,0 +1,28 @@
+toolkit_version: 0.2.0
+setup: pending
+layout: 1
+budgets:
+  agents_md_tokens: 2500
+  state_lines: 60
+  plan_lines: 300
+  skill_tokens: 1500
+  role_tokens: 1000
+  summary_words: 600
+review:
+  promotion_level: L1
+  external_level: L2
+require_signed_approvals: false
+auto_fetch_open_access: false
+store: .demon/store
+cache_exclude:
+- studies/*/runs/**
+- studies/*/reviews/**
+- log/**
+- archive/**
+- literature/**
+- '**/*.md'
+- studies/*/study.yaml
+- papers/**
+large_file_bytes: 1000000
+harnesses:
+- claude-code

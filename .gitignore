@@ -1,0 +1,7 @@
+.demon/store/
+.demon/cache/
+literature/refs/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
