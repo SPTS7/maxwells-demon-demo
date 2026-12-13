@@ -56,11 +56,12 @@ One entry per incident. Kind is one of: blocked-wrongly, let-through-wrongly, to
 - Tool did: the build stopped with `! You can't use `macro parameter character #' in math mode.` at `l.25 ...rangle}{3 \langle m^2 \rangle^2}, \quad {#` and later `LaTeX Warning: Reference `fig:binder' on page 1 undefined on input line 31.` (and `fig:scaling`, line 42). Causes in the manuscript: the equation label was written inside the display (`$$ ... \quad {#eq:binder}$$`) instead of after it (`$$ ... $$ {#eq:name}`), and the text refers to `@tbl:summary` while the table is labelled `{#tab:summary}`, so the reference stayed literal `@tbl:summary` in `main.tex`. `demon check` (latex rule, L2 review included) reported nothing and `demon export` wrote the draft without a warning.
 - Should have: the `latex` rule flags a `{#eq:...}` inside `$$...$$` and an `@tbl:`/`@fig:`/`@eq:` reference with no matching label (and the `{#tab:}` versus `@tbl:` prefix pair deserves a hint).
 - Kind: let-through-wrongly
-- Status: open
+- After the fix, `demon check` reported: "line 11: {#eq:binder} inside $$…$$: put the label after the closing $$, as $$…$$ {#eq:binder}" and "line 17: @tbl:summary: unsupported cross-reference prefix (use eq, fig or tab); did you mean @tab:summary?"
+- Status: fixed in 9967b91
 
 ## F-09 compiling the LaTeX draft in place makes the next `demon export` refuse
 - Doing: running `latexmk -pdf main.tex` in `latex/` of the export, as `latex/README.md` says, then exporting again to the same folder.
 - Tool did: `error: .../maxwells-demon-demo-export: latex/ differs from what demon wrote: latex/main.aux (not written by demon), latex/main.fdb_latexmk (not written by demon), latex/main.fls (not written by demon), latex/main.log (not written by demon), latex/main.out (not written by demon), latex/main.pdf (not written by demon); move or delete .../latex first`.
 - Should have: ignore build products (`.aux`, `.log`, `.out`, `.fls`, `.fdb_latexmk`, `.pdf`, ...) in that check; only hand edits of `main.tex` and the other written files matter.
 - Kind: too-many-steps
-- Status: open
+- Status: fixed in f733d37

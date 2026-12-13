@@ -8,13 +8,13 @@ The two-dimensional Ising model on a square lattice with periodic boundaries has
 
 We simulate the model with $J = k_B = 1$ and zero field, using Wolff cluster updates. Every run starts from a seeded generator, so the same seeds give bit-identical results. Uncertainties come from a bootstrap over whole seeds, 8 seeds per point, repeating the whole analysis in each resample. The Binder cumulant of the magnetisation per spin $m$ is
 
-$$U = 1 - \frac{\langle m^4 \rangle}{3 \langle m^2 \rangle^2}, \quad {#eq:binder}$$
+$$U = 1 - \frac{\langle m^4 \rangle}{3 \langle m^2 \rangle^2},$$ {#eq:binder}
 
 and curves of $U(T)$ for different $L$ cross near the critical temperature. Study S-001 used lattice sizes 8, 16 and 32 on the grid $T = 2.20$ to $2.34$ in steps of 0.01, with 500 thermalisation and 8000 measurement sweeps. Study S-002 used sizes 8, 12, 16, 24 and 32 at the exact $T_c$, with 500 thermalisation and 2000 measurement sweeps.
 
 ## Result 1: the critical temperature
 
-The crossings of the Binder curves for the pairs (8, 16) and (16, 32) average to $T_c =$ 2.2675 ± 0.0013 [C-0001] (statistical), within 0.010 [C-0001] of the exact 2.2692 for lattice sizes up to 32 (@fig:binder, @tbl:summary). The error is statistical only: the finite-size error is not estimated and is covered only by the tolerance of 0.010 [C-0001], so we claim agreement within that tolerance and not a determination to 0.0013 [C-0001].
+The crossings of the Binder curves for the pairs (8, 16) and (16, 32) average to $T_c =$ 2.2675 ± 0.0013 [C-0001] (statistical), within 0.010 [C-0001] of the exact 2.2692 for lattice sizes up to 32 (@fig:binder, @tab:summary). The error is statistical only: the finite-size error is not estimated and is covered only by the tolerance of 0.010 [C-0001], so we claim agreement within that tolerance and not a determination to 0.0013 [C-0001].
 
 ![Binder cumulant against temperature for three lattice sizes. Error bars are standard errors over 8 seeds. The grey band is the crossing estimate and its statistical error; the dashed line is the exact $T_c$.](../figures/binder.pdf){#fig:binder}
 
