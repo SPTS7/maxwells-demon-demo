@@ -26,3 +26,5 @@ cache_exclude:
 large_file_bytes: 1000000
 harnesses:
 - claude-code
+- gemini-cli
+- antigravity
