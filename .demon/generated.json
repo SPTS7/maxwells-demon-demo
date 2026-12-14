@@ -1,5 +1,5 @@
 {
-  "toolkit_version": "0.3.0",
+  "toolkit_version": "0.3.1",
   "files": {
     ".agents/skills/adopt-project/SKILL.md": "80503be33dce61a8ab340b5d65ea118d299b37ebeb9f6b95679fb1704e446470",
     ".agents/skills/amend-prereg/SKILL.md": "87c6c6b92f6f09ef26bb43c27a71b301ad7bb54b12fe503a11c8eaab359f9aa2",
@@ -35,7 +35,7 @@
     ".agents/skills/role-reviewer/SKILL.md": "228f9d17d75329608da4e097296e8581c82c04ef9c93a5dff17e4b0c0d9bde50",
     ".agents/skills/role-setup/SKILL.md": "3263f45658c302d24a3be7624d8209816ec7ae0679aaf0f46e0fe87e661a5768",
     ".agents/skills/role-writer/SKILL.md": "35a202bb4f3144c508cf27a37a05ac187be5ed1a73e5166091e132545d8d0b14",
-    ".agents/skills/run-experiment/SKILL.md": "77b446f8c8e192015400d5d10793149b41f674357cbafc4383beceb8f603d690",
+    ".agents/skills/run-experiment/SKILL.md": "2ba4e74d9e366892f4ec5a890cadcd8213641bc475eef323706fcf68fd123d6c",
     ".agents/skills/sanity-check/SKILL.md": "9044a0775f24bd960afd4a20f96c863c4cf8532800719f76fc92d821c99a1097",
     ".agents/skills/sanity-check/scripts/units.py": "6384e4e7b7dfc6fcc231ffeedacabe8d091abed27d158d56277e9e59c04f74d5",
     ".agents/skills/save-state/SKILL.md": "1dd099a2950506a53623df5874f5eed514a88ea8c6700de166728ad99aa11bba",
@@ -82,7 +82,7 @@
     ".claude/skills/review/SKILL.md": "d90988899d7adacb2be8eb4caf5064f6094a7b8a0cb04ef6341fc1cf89c1bd89",
     ".claude/skills/review/paper-checklist.md": "880e8f69ca94bb8dc4350f49aaf9fdc158013595ac5f5dd66bc73717dc2ef529",
     ".claude/skills/review/prereg-checklist.md": "eecad5fc1525e94d8be07fd4c8c33c55dff257f46856b84a45c8c7b821f28c05",
-    ".claude/skills/run-experiment/SKILL.md": "77b446f8c8e192015400d5d10793149b41f674357cbafc4383beceb8f603d690",
+    ".claude/skills/run-experiment/SKILL.md": "2ba4e74d9e366892f4ec5a890cadcd8213641bc475eef323706fcf68fd123d6c",
     ".claude/skills/sanity-check/SKILL.md": "9044a0775f24bd960afd4a20f96c863c4cf8532800719f76fc92d821c99a1097",
     ".claude/skills/sanity-check/scripts/units.py": "6384e4e7b7dfc6fcc231ffeedacabe8d091abed27d158d56277e9e59c04f74d5",
     ".claude/skills/save-state/SKILL.md": "1dd099a2950506a53623df5874f5eed514a88ea8c6700de166728ad99aa11bba",
@@ -129,7 +129,7 @@
     ".gemini/skills/role-reviewer/SKILL.md": "1d7a48040e6cc09fbea7042b2a8faa0728f791420fe35015eadecae7ca5b209f",
     ".gemini/skills/role-setup/SKILL.md": "f3a1bb3fab558038d6ebbf4e7c4eb68f1196eeb06c883c5e0816fca54e591c23",
     ".gemini/skills/role-writer/SKILL.md": "a5b1ed14d1678406a01c2ad1fe9c77243146aafdbb95dacb06c4af2bfea3e3fa",
-    ".gemini/skills/run-experiment/SKILL.md": "77b446f8c8e192015400d5d10793149b41f674357cbafc4383beceb8f603d690",
+    ".gemini/skills/run-experiment/SKILL.md": "2ba4e74d9e366892f4ec5a890cadcd8213641bc475eef323706fcf68fd123d6c",
     ".gemini/skills/sanity-check/SKILL.md": "9044a0775f24bd960afd4a20f96c863c4cf8532800719f76fc92d821c99a1097",
     ".gemini/skills/sanity-check/scripts/units.py": "6384e4e7b7dfc6fcc231ffeedacabe8d091abed27d158d56277e9e59c04f74d5",
     ".gemini/skills/save-state/SKILL.md": "1dd099a2950506a53623df5874f5eed514a88ea8c6700de166728ad99aa11bba",
@@ -142,7 +142,7 @@
     ".gemini/skills/uncertainty/scripts/bootstrap.py": "f5831ae05683a284b4a555fd194eaa117e6cb480928386b5425441241e9ef2ce",
     ".gemini/skills/using-demon/SKILL.md": "7fd591ffb0dcb5905d47161157a48f8ae46f5af6f84734c12a98aebc9282ef16",
     ".gemini/skills/validate-code/SKILL.md": "bc4e1bf8f5e685330777bcf4ea67ae1f0c032f7dff3bee18962848fa164873fe",
-    ".github/workflows/demon-check.yml": "ee2941cf323f656ed1740494e9ffa15868f6970e4b2ba9474f79defbc203e15e"
+    ".github/workflows/demon-check.yml": "67dd7017a9c505c7ec60815388dd727c3eed85d420d76deab931d83f343d081b"
   },
   "mcp_servers": []
 }
