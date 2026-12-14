@@ -29,7 +29,7 @@ The uncertainties are statistical only. The finite-size error of S-001 is not es
 
 1. Clone the repository and enter it.
 2. `uv sync`
-3. `uv tool install "git+https://github.com/SPTS7/maxwells-demon@v0.3.1"`
+3. `uv tool install "git+https://github.com/SPTS7/maxwells-demon@v0.4.0"`
 4. `demon check` (expect no errors).
 5. Check that each confirmatory run reproduces (each is re-run at its own commit in a temporary worktree, so this works from a fresh clone):
    `demon run --verify R-20261213-205703-95a49f`
