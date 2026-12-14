@@ -1,5 +1,5 @@
 {
-  "toolkit_version": "0.4.0",
+  "toolkit_version": "0.5.0",
   "files": {
     ".agents/skills/adopt-project/SKILL.md": "7a3e6ff45d05771386ca5293b6be6869c7f2443a95c201ff74d0adb5e15f7d69",
     ".agents/skills/amend-prereg/SKILL.md": "87c6c6b92f6f09ef26bb43c27a71b301ad7bb54b12fe503a11c8eaab359f9aa2",
@@ -142,7 +142,7 @@
     ".gemini/skills/uncertainty/scripts/bootstrap.py": "f5831ae05683a284b4a555fd194eaa117e6cb480928386b5425441241e9ef2ce",
     ".gemini/skills/using-demon/SKILL.md": "7fd591ffb0dcb5905d47161157a48f8ae46f5af6f84734c12a98aebc9282ef16",
     ".gemini/skills/validate-code/SKILL.md": "bc4e1bf8f5e685330777bcf4ea67ae1f0c032f7dff3bee18962848fa164873fe",
-    ".github/workflows/demon-check.yml": "09af7910f76a894fa06c47c255aa6eeb3a44f78ef8e240108f397d339adac5b2"
+    ".github/workflows/demon-check.yml": "5648d91f81006a6055f8e6630aa2d70e7da7b0bcc7c432c4714f5005eea2568f"
   },
   "mcp_servers": []
 }

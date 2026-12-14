@@ -9,5 +9,5 @@ jobs:
         with:
           fetch-depth: 0
       - uses: astral-sh/setup-uv@v5
-      - run: uv tool install "git+https://github.com/SPTS7/maxwells-demon@v0.4.0"
+      - run: uv tool install "git+https://github.com/SPTS7/maxwells-demon@v0.5.0"
       - run: demon check
