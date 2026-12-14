@@ -1,7 +1,7 @@
 {
   "toolkit_version": "0.3.1",
   "files": {
-    ".agents/skills/adopt-project/SKILL.md": "80503be33dce61a8ab340b5d65ea118d299b37ebeb9f6b95679fb1704e446470",
+    ".agents/skills/adopt-project/SKILL.md": "7a3e6ff45d05771386ca5293b6be6869c7f2443a95c201ff74d0adb5e15f7d69",
     ".agents/skills/amend-prereg/SKILL.md": "87c6c6b92f6f09ef26bb43c27a71b301ad7bb54b12fe503a11c8eaab359f9aa2",
     ".agents/skills/cite-check/SKILL.md": "24081dca552dae1fbe18977f133d2d2f0565b6035f34aeb1fcb9c66aef9769e3",
     ".agents/skills/claim/SKILL.md": "7de4da4d16daeba9eaff3df7c06f08e11755cafe671ebd9b9c0debfa29a0f604",
@@ -54,7 +54,7 @@
     ".claude/agents/reviewer.md": "a065bcf09207ec0fdbed07ab3b6920cbbe20bedcbc9d3c3a48a957a7923a38e1",
     ".claude/agents/setup.md": "d901002c06bb2e10dd95b8a68c1c9d57940798fa5b2d67c3118f59f7744f813e",
     ".claude/agents/writer.md": "8a815cbec3651c41e259698b1961be370ea0f5ddcb14a3f815b018c224630e7e",
-    ".claude/skills/adopt-project/SKILL.md": "80503be33dce61a8ab340b5d65ea118d299b37ebeb9f6b95679fb1704e446470",
+    ".claude/skills/adopt-project/SKILL.md": "7a3e6ff45d05771386ca5293b6be6869c7f2443a95c201ff74d0adb5e15f7d69",
     ".claude/skills/amend-prereg/SKILL.md": "87c6c6b92f6f09ef26bb43c27a71b301ad7bb54b12fe503a11c8eaab359f9aa2",
     ".claude/skills/cite-check/SKILL.md": "24081dca552dae1fbe18977f133d2d2f0565b6035f34aeb1fcb9c66aef9769e3",
     ".claude/skills/claim/SKILL.md": "7de4da4d16daeba9eaff3df7c06f08e11755cafe671ebd9b9c0debfa29a0f604",
@@ -95,7 +95,7 @@
     ".claude/skills/uncertainty/scripts/bootstrap.py": "f5831ae05683a284b4a555fd194eaa117e6cb480928386b5425441241e9ef2ce",
     ".claude/skills/using-demon/SKILL.md": "7fd591ffb0dcb5905d47161157a48f8ae46f5af6f84734c12a98aebc9282ef16",
     ".claude/skills/validate-code/SKILL.md": "bc4e1bf8f5e685330777bcf4ea67ae1f0c032f7dff3bee18962848fa164873fe",
-    ".gemini/skills/adopt-project/SKILL.md": "80503be33dce61a8ab340b5d65ea118d299b37ebeb9f6b95679fb1704e446470",
+    ".gemini/skills/adopt-project/SKILL.md": "7a3e6ff45d05771386ca5293b6be6869c7f2443a95c201ff74d0adb5e15f7d69",
     ".gemini/skills/amend-prereg/SKILL.md": "87c6c6b92f6f09ef26bb43c27a71b301ad7bb54b12fe503a11c8eaab359f9aa2",
     ".gemini/skills/cite-check/SKILL.md": "24081dca552dae1fbe18977f133d2d2f0565b6035f34aeb1fcb9c66aef9769e3",
     ".gemini/skills/claim/SKILL.md": "7de4da4d16daeba9eaff3df7c06f08e11755cafe671ebd9b9c0debfa29a0f604",
