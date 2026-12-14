@@ -6,7 +6,7 @@
   ],
   "figure": "scaling",
   "output": "figures/scaling.pdf",
-  "output_sha256": "3ef435e36ad6691fe8a12f869db3f98af2a443f432fad4add5e2336de0964071",
+  "output_sha256": "9e2058c0903d0412c329b307cf19a286ad8c3d3aedca98be09fdce6db841f7ae",
   "runs": {
     "S-002/R-20261213-210247-5cc2fe": {
       "commit": "950e007e81a2c126e0542a04bc8cbb88679b4f5b",

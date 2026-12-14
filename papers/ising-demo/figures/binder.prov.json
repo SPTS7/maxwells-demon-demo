@@ -6,7 +6,7 @@
   ],
   "figure": "binder",
   "output": "figures/binder.pdf",
-  "output_sha256": "b9bd71f453671b5cc60292a704f875afc81a41e9978c48ccacd8070e7a2c13b0",
+  "output_sha256": "5dfd5c311a8ebf5a31ce813e34c9a7887dfa88e3d6ece9248f6764418e16d39a",
   "runs": {
     "S-001/R-20261213-205703-95a49f": {
       "commit": "c0a5b9c637454f59ded3efc2b8b95d2482538981",
