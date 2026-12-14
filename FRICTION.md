@@ -1,6 +1,6 @@
 # Friction log
 
-This log lists what the Ising demo found wrong with maxwells-demon while it was built: refusals that were unreasonable, mistakes the tool let through, and tasks that took too many commands. Entries F-01 to F-10 were all fixed in maxwells-demon 0.3.0; the short commit after each status is the fix in the `maxwells-demon` repository (F-07 and F-10 were re-checked in this demo). F-11 was found while verifying the 0.3.0 fixes and is open.
+This log lists what the Ising demo found wrong with maxwells-demon while it was built: refusals that were unreasonable, mistakes the tool let through, and tasks that took too many commands. Entries F-01 to F-10 were all fixed in maxwells-demon 0.3.0; the short commit after each status is the fix in the `maxwells-demon` repository (F-07 and F-10 were re-checked in this demo). F-11 was found while verifying the 0.3.0 fixes and was fixed in 0.3.1.
 
 One entry per incident. Kind is one of: blocked-wrongly, let-through-wrongly, too-many-steps.
 
@@ -52,7 +52,7 @@ One entry per incident. Kind is one of: blocked-wrongly, let-through-wrongly, to
 - Should have: `demon run --verify <run_id>`: rerun the recorded command at the recorded commit without recording anything, and report per output file whether the hash matches.
 - Kind: too-many-steps
 - Status: fixed in maxwells-demon 0.3.0 (db88b56)
-- Verified in the demo: `demon run --verify` reported `reproduces: 2/2 outputs identical` for both R-20261213-205703-95a49f and R-20261213-210247-5cc2fe when run in a checkout of the commit that records the run (see F-11 for the refusal in the current tree).
+- Verified in the demo: `demon run --verify` reported `reproduces: 2/2 outputs identical` for both R-20261213-205703-95a49f and R-20261213-210247-5cc2fe (under 0.3.1 from any checkout; see F-11).
 
 ## F-08 two manuscript slips pass `demon check` and `demon export` but break the LaTeX build
 - Doing: building the exported draft with `latexmk -pdf main.tex`.
@@ -82,4 +82,5 @@ One entry per incident. Kind is one of: blocked-wrongly, let-through-wrongly, to
 - Tool did: `error: R-20261213-205703-95a49f was made from different inputs (code, params, lock or environment); check out its commit c0a5b9c637454f59ded3efc2b8b95d2482538981 to verify it`. The tree had later tracked changes (S-003, tests, regenerated skills). Checking out c0a5b9c as advised gave `error: no recorded run R-20261213-205703-95a49f`, because the metadata records the lock commit and the run record itself is committed one commit later (c2aeb73; for S-002 950e007 then 4f04621). In a checkout of c2aeb73 / 4f04621 it worked: `reproduces: 2/2 outputs identical` for both (a few minutes each).
 - Should have: say which commit holds the run record, or verify against the recorded commit's tree without a manual checkout (for example in a temporary worktree made by `demon run --verify` itself); at least do not point at a commit that cannot find the run.
 - Kind: too-many-steps
-- Status: open
+- Status: fixed in maxwells-demon 0.3.1 (7d2583e)
+- Verified in the demo: from the current tree under 0.3.1, `demon run --verify` checks each run out at its own commit in a temporary worktree and reported `reproduces: 2/2 outputs identical` for both runs, with no manual checkout and nothing left behind.
