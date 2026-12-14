@@ -22,20 +22,21 @@ The uncertainties are statistical only. The finite-size error of S-001 is not es
 - `claims/INDEX.md`: the approved claims.
 - `papers/ising-demo/`: manuscript, figure scripts, figures with provenance files, paper review.
 - [`TAMPER.md`](TAMPER.md): deliberate attempts to cheat the rules and what `demon` said.
-- [`FRICTION.md`](FRICTION.md): what this demo found wrong with the tool (refusals that were unreasonable, mistakes it let through, steps that took too many commands), with the status of each entry (open or fixed). It lists 9 entries: 3 are fixed in the tool, 6 are open.
+- [`FRICTION.md`](FRICTION.md): what this demo found wrong with the tool (refusals that were unreasonable, mistakes it let through, steps that took too many commands), with the status of each entry (open or fixed). It lists 11 entries: 10 found while building the demo, all 10 fixed in maxwells-demon 0.3.0; F-11 (found while verifying the fixes) is open.
 - [`paper/ising-demo.pdf`](paper/ising-demo.pdf): the paper, built from the LaTeX draft of `demon export` (4 pages), so it can be read without LaTeX.
 
 ## Reproduce
 
 1. Clone the repository and enter it.
 2. `uv sync`
-3. `uv tool install git+https://github.com/SPTS7/maxwells-demon`
+3. `uv tool install "git+https://github.com/SPTS7/maxwells-demon@v0.3.0"`
 4. `demon check` (expect no errors).
-5. Rerun the confirmatory runs without the cache, each as the recorded command of its study:
-   `demon run S-001 --no-cache -- uv run python studies/S-001-critical-temperature/run.py`
-   `demon run S-002 --no-cache -- uv run python studies/S-002-mean-field-scaling/run.py`
-   Each rerun records a new run in your clone and needs a git identity there.
+5. Check that each confirmatory run reproduces (run these in a checkout of the commit that records the run: `c2aeb73` for S-001, `4f04621` for S-002; see F-11):
+   `demon run --verify R-20261213-205703-95a49f`
+   `demon run --verify R-20261213-210247-5cc2fe`
+   Each prints `reproduces: 2/2 outputs identical` and records nothing.
+6. Figures reproduce byte for byte: `demon figure ising-demo` twice gives identical PDFs.
 
-Both reproduced bit for bit in a clean clone: the output hashes equal those of the recorded runs (F-07 in `FRICTION.md` notes this is manual today).
+Fallback without `--verify`: rerun a study with `demon run S-001 --no-cache -- uv run python studies/S-001-critical-temperature/run.py` (same for S-002) and compare the output hashes in the two `metadata.json` files; this records a new run and needs a git identity.
 
 Optional tools: `latexmk` builds the PDF from the LaTeX draft that `demon export` writes (`cd latex && latexmk -pdf main.tex`); `pdftotext` is used for literature matching and this demo does not need it.
